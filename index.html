@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aditya Kumar Mishra | Personal Page</title>
+<title>Aditya Kumar Mishra | Personal Brand</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 
@@ -19,6 +19,7 @@ body {
   min-height: 100vh;
 }
 
+/* CARD */
 .container {
   background: rgba(255,255,255,0.05);
   padding: 45px;
@@ -28,8 +29,15 @@ body {
   backdrop-filter: blur(12px);
   box-shadow: 0 0 40px rgba(0,0,0,0.7);
   border: 1px solid rgba(255,255,255,0.1);
+  transition: 0.4s;
 }
 
+/* GLOW EFFECT */
+.container:hover {
+  box-shadow: 0 0 60px #38bdf8;
+}
+
+/* IMAGE */
 img {
   width: 110px;
   height: 110px;
@@ -38,17 +46,20 @@ img {
   border: 3px solid #38bdf8;
 }
 
+/* NAME */
 h1 {
   margin: 10px 0;
   font-size: 28px;
 }
 
+/* SUBTEXT */
 .sub {
   font-size: 14px;
   opacity: 0.7;
   margin-bottom: 15px;
 }
 
+/* DESCRIPTION */
 .desc {
   font-size: 14px;
   opacity: 0.85;
@@ -56,6 +67,7 @@ h1 {
   margin-bottom: 15px;
 }
 
+/* INFO */
 .info {
   text-align: left;
   margin-top: 10px;
@@ -65,18 +77,21 @@ h1 {
   margin: 5px 0;
 }
 
+/* SHAYARI */
 .shayari {
   margin-top: 20px;
   font-style: italic;
   color: #38bdf8;
 }
 
+/* BADMOS LINE */
 .badmos {
   margin-top: 10px;
   font-size: 13px;
   opacity: 0.8;
 }
 
+/* BUTTON */
 .btn {
   margin-top: 20px;
   padding: 10px 20px;
@@ -93,6 +108,7 @@ h1 {
   transform: scale(1.1);
 }
 
+/* LINKS */
 .link {
   display: block;
   margin-top: 10px;
@@ -104,6 +120,7 @@ h1 {
   text-decoration: underline;
 }
 
+/* FOOTER */
 footer {
   margin-top: 15px;
   font-size: 12px;
@@ -116,12 +133,16 @@ footer {
 
 <div class="container">
 
+  <!-- IMAGE -->
   <img src="https://via.placeholder.com/110" alt="Profile">
 
+  <!-- NAME -->
   <h1>Aditya Kumar Mishra</h1>
 
+  <!-- SUB -->
   <div class="sub">Class 11th Student | Prayagraj, Uttar Pradesh 🇮🇳</div>
 
+  <!-- DESCRIPTION -->
   <div class="desc">
     A focused and self-driven learner with a strong interest in technology, creativity, and innovation.  
     Known for maintaining a balance between discipline and an unconventional mindset, I believe in learning beyond textbooks and building real-world skills like AI tools and web development.  
@@ -129,23 +150,30 @@ footer {
     I don’t just follow the system — I understand it, and then make my own path.
   </div>
 
+  <!-- INFO -->
   <div class="info">
     <p><strong>Email:</strong> adityakumarmishra0024@gmail.com</p>
     <p><strong>Instagram:</strong> @_idk_aditya307</p>
     <p><strong>GitHub:</strong> ldkaditya09</p>
   </div>
 
+  <!-- SHAYARI -->
   <div class="shayari">
     “Sharafat bhi rakhta hoon, aur andaaz bhi alag hai,  
     Samajhne wale samajh jaate hain, baaki ke liye main sirf ek naam nahi — ek soch hoon.”
   </div>
 
+  <!-- BADMOS LINE -->
   <div class="badmos">
     Backbench pe baithta hoon, par soch front line ki rakhta hoon.
   </div>
 
-  <button class="btn">Connect</button>
+  <!-- CONNECT BUTTON (WORKING) -->
+  <a href="mailto:adityakumarmishra0024@gmail.com">
+    <button class="btn">Connect</button>
+  </a>
 
+  <!-- LINKS -->
   <a class="link" href="https://instagram.com/_idk_aditya307" target="_blank">
     Visit Instagram Profile
   </a>
@@ -154,8 +182,9 @@ footer {
     Visit GitHub Profile
   </a>
 
+  <!-- FOOTER -->
   <footer>
-    © 2026 Aditya Kumar Mishra | Personal Page
+    © 2026 Aditya Kumar Mishra | Personal Brand
   </footer>
 
 </div>
